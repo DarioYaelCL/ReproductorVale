@@ -1,4 +1,4 @@
-# Estrategia de QA Backend - Spotifake
+# Estrategia de QA Backend - Udelp Music
 
 ## Niveles de Prueba
 
@@ -8,8 +8,8 @@
 - **Cobertura Mínima:** 80% de las clases de servicio.
 
 ### 2. Pruebas de Integración (Integration Testing)
-- **Herramientas:** Testcontainers, Spring Boot Test.
-- **Objetivo:** Verificar la interacción entre el código y la base de datos (PostgreSQL/MongoDB) o servicios externos.
+- **Herramientas:** H2 en memoria, Spring Boot Test.
+- **Objetivo:** Verificar la interacción entre el código y la base de datos H2.
 - **Escenarios:** Persistencia de datos, transacciones y consultas complejas.
 
 ### 3. Pruebas de API (Contract & Functional Testing)
@@ -22,10 +22,10 @@
 - **Role-Based Access Control (RBAC):** Asegurar que solo usuarios con rol `ADMIN` pueden realizar acciones críticas.
 
 ### 5. Pruebas de Carga y Rendimiento
-- **Objetivo:** Validar la latencia en la entrega de URLs de streaming y metadatos bajo concurrencia.
+- **Objetivo:** Validar la latencia en la entrega de archivos de streaming y metadatos bajo concurrencia.
 
 ## Checklist de Calidad para Pull Requests (PR)
 - [ ] ¿Tiene pruebas unitarias para la nueva lógica?
-- [ ] ¿Los nombres de los tests son descriptivos (Ej: `shouldReturnProductListWhenDatabaseIsNotEmpty`)?
+- [ ] ¿Los nombres de los tests son descriptivos (Ej: `shouldReturnSongListWhenDatabaseIsNotEmpty`)?
 - [ ] ¿Se han manejado los escenarios de error (404, 400, 500)?
 - [ ] ¿La documentación de Swagger/OpenAPI está actualizada?

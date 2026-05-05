@@ -1,0 +1,11 @@
+plugins {
+    id("com.android.application") version "8.3.2" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.23" apply false
+    id("com.google.dagger.hilt.android") version "2.51.1" apply false
+    id("com.google.devtools.ksp") version "1.9.23-1.0.20" apply false
+}
+
+// Redirigir el directorio de build para evitar conflictos con OneDrive
+allprojects {
+    layout.buildDirectory.set(file("C:/Users/yael_/.gradle_builds/ReproductorRegina/frontend/${project.name}/build"))
+}

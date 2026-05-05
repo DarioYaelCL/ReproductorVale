@@ -1,4 +1,4 @@
-# Casos de Uso y Procesos - Spotifake
+# Casos de Uso y Procesos - Udelp Music
 
 ## Frontend (Kotlin Nativo - Android)
 
@@ -35,16 +35,16 @@
 - **Perfiles:** Registro, login y gestión de datos de usuario.
 
 ### Servicio de Catálogo
-- **API REST:** Endpoints para consultas de metadatos almacenados en bases de datos (Spring Data JPA/Mongo).
+- **API REST:** Endpoints para consultas de metadatos almacenados en **H2 Database** (Spring Data JPA).
 - **Búsqueda Indexada:** Implementación de búsqueda eficiente sobre el catálogo de audio.
 
 ### Streaming & Entrega
-- **Servicio de Archivos:** Generación de URLs prefirmadas (AWS S3 / Google Cloud Storage) para acceso seguro a los binarios de audio (.mp3, .flac).
-- **CDN Integration:** Configuración de cacheo para entrega de baja latencia.
+- **Servicio de Archivos Locales:** Los archivos de audio (.mp3, .wav, .flac, .ogg) se almacenan en el sistema de archivos local del servidor (carpeta configurable via `application.properties`).
+- **Streaming Directo:** El backend sirve los archivos de audio directamente via endpoint REST con soporte para Range Requests.
 
 ### Servicio de Actividad del Usuario
 - **Telemetría:** Registro de eventos de escucha, skips y tiempo de reproducción para alimentar el motor de recomendaciones.
-- **Estadísticas:** Generación de resúmenes anuales/mensuales de escucha.
+- **Estadísticas:** Generación de resúmenes de escucha.
 
 ### Sincronización de Datos
-- **Consistencia:** Mantener playlists y bibliotecas sincronizadas en tiempo real entre múltiples dispositivos del mismo usuario.
+- **Consistencia:** Mantener playlists y bibliotecas sincronizadas entre sesiones del mismo usuario.

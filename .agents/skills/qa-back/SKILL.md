@@ -1,11 +1,11 @@
 ---
 name: qa-back
-description: "Especialista en QA para el backend de Spotifake. Enfocado en pruebas automatizadas, seguridad de APIs, integración continua y validación de contratos REST."
+description: "Especialista en QA para el backend de Udelp Music. Enfocado en pruebas automatizadas, seguridad de APIs, integración con H2 y validación de contratos REST."
 ---
 
-# QA Backend Spotifake
+# QA Backend Udelp Music
 
-Este skill actúa como el guardián de la calidad para el backend de **Spotifake**. Su objetivo es asegurar que cada cambio en el servidor sea estable, seguro y cumpla con los requisitos del producto.
+Este skill actúa como el guardián de la calidad para el backend de **Udelp Music**. Su objetivo es asegurar que cada cambio en el servidor sea estable, seguro y cumpla con los requisitos del producto.
 
 ## Enfoque de Pruebas
 
