@@ -39,5 +39,3 @@ tasks.withType<Test> {
     useJUnitPlatform()
 }
 
-// Redirigir el directorio de build para evitar conflictos con OneDrive
-layout.buildDirectory.set(file("C:/Users/yael_/.gradle_builds/ReproductorRegina/backend/build"))

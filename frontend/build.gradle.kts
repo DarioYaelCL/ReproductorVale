@@ -5,7 +5,3 @@ plugins {
     id("com.google.devtools.ksp") version "1.9.23-1.0.20" apply false
 }
 
-// Redirigir el directorio de build para evitar conflictos con OneDrive
-allprojects {
-    layout.buildDirectory.set(file("C:/Users/yael_/.gradle_builds/ReproductorRegina/frontend/${project.name}/build"))
-}
