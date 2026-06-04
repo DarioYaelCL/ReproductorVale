@@ -15,7 +15,7 @@
 - **Objetivo:** Ejecutar flujos completos de usuario en un emulador o dispositivo real.
 
 ### 4. Pruebas de Snapshot / Regresión Visual
-- **Objetivo:** Detectar cambios inesperados en el diseño sepia o pixel-perfect issues al actualizar componentes.
+- **Objetivo:** Detectar cambios inesperados en el diseño o pixel-perfect issues al actualizar componentes.
 
 ### 5. Pruebas de Performance en Dispositivo
 - **Herramientas:** Macrobenchmark.
@@ -25,7 +25,7 @@
 - **Reproductor:** Verificar que los controles de medios responden correctamente.
 - **Offline Mode:** Asegurar que la UI maneja correctamente la falta de conexión.
 - **Adaptabilidad:** Probar en diferentes tamaños de pantalla y orientaciones.
-- **Accesibilidad:** Uso de TalkBack y validación de contrastes con paleta sepia.
+- **Accesibilidad:** Uso de TalkBack y validación de contrastes.
 
 ## Checklist de QA Mobile
 - [ ] ¿El componente maneja el estado de "Cargando"?

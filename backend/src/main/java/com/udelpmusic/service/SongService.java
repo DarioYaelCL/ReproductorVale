@@ -45,6 +45,10 @@ public class SongService {
         return songsByTitle.stream().distinct().map(this::toDto).collect(Collectors.toList());
     }
 
+    public List<SongDto> getSongsByAlbum(Long albumId) {
+        return songRepository.findByAlbumId(albumId).stream().map(this::toDto).collect(Collectors.toList());
+    }
+
     public void recordPlayHistory(Long userId, Long songId) {
         User user = userRepository.findById(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User not found"));

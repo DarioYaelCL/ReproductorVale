@@ -27,7 +27,7 @@
         </activity>
 
         <service
-            android:name=".player.MusicPlayerService"
+            android:name=".player.MusicService"
             android:exported="true"
             android:foregroundServiceType="mediaPlayback">
             <intent-filter>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Udelp Music</string>
+    <string name="home_title">Explore Songs 🎵</string>
+    <string name="search_hint">Search songs or artists...</string>
+    <string name="login_button">LET ME IN! 🚀</string>
+    <string name="register_button">CREATE ACCOUNT! 🎉</string>
+</resources>

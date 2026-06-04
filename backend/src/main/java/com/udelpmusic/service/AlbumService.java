@@ -22,6 +22,11 @@ public class AlbumService {
         return albumRepository.findAll().stream().map(this::toDto).collect(Collectors.toList());
     }
 
+    public List<AlbumDto> searchAlbums(String query) {
+        return albumRepository.findByTitleContainingIgnoreCase(query)
+                .stream().map(this::toDto).collect(Collectors.toList());
+    }
+
     public AlbumDto getAlbumById(Long id) {
         Album album = albumRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Album not found with id: " + id));

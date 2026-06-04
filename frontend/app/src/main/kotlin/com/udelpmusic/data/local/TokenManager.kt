@@ -21,4 +21,16 @@ class TokenManager @Inject constructor(@ApplicationContext context: Context) {
     fun clearToken() {
         prefs.edit().remove("jwt_token").apply()
     }
+
+    fun saveUserId(userId: Long) {
+        prefs.edit().putLong("user_id", userId).apply()
+    }
+
+    fun getUserId(): Long {
+        return prefs.getLong("user_id", -1L)
+    }
+
+    fun clearAll() {
+        prefs.edit().clear().apply()
+    }
 }

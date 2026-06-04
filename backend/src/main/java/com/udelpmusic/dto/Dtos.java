@@ -39,4 +39,10 @@ public class Dtos {
         String coverUrl,
         Long userId
     ) {}
+
+    public record GlobalSearchDto(
+        java.util.List<ArtistDto> artists,
+        java.util.List<AlbumDto> albums,
+        java.util.List<SongDto> songs
+    ) {}
 }

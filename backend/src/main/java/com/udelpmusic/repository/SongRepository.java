@@ -10,4 +10,5 @@ import java.util.List;
 public interface SongRepository extends JpaRepository<Song, Long> {
     List<Song> findByTitleContainingIgnoreCase(String title);
     List<Song> findByArtistNameContainingIgnoreCase(String artistName);
+    List<Song> findByAlbumId(Long albumId);
 }

@@ -12,9 +12,11 @@ import java.util.List;
 public class AlbumController {
 
     private final AlbumService albumService;
+    private final com.udelpmusic.service.SongService songService;
 
-    public AlbumController(AlbumService albumService) {
+    public AlbumController(AlbumService albumService, com.udelpmusic.service.SongService songService) {
         this.albumService = albumService;
+        this.songService = songService;
     }
 
     @GetMapping
@@ -25,5 +27,10 @@ public class AlbumController {
     @GetMapping("/{id}")
     public ResponseEntity<AlbumDto> getAlbumById(@PathVariable Long id) {
         return ResponseEntity.ok(albumService.getAlbumById(id));
+    }
+
+    @GetMapping("/{id}/songs")
+    public ResponseEntity<List<com.udelpmusic.dto.Dtos.SongDto>> getSongsByAlbum(@PathVariable Long id) {
+        return ResponseEntity.ok(songService.getSongsByAlbum(id));
     }
 }
